@@ -1,4 +1,3 @@
-// README-config-summary.md (short guide)
 # Config + Infra (summary)
 
 1. Start Elasticsearch and Kibana:
