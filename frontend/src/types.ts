@@ -4,7 +4,8 @@ export type ClassificationResult = {
     matched: string[];
   };
   
-  export type Booking = {
+
+export type Booking = {
     id: string;
     customerName?: string;
     companyName?: string;
