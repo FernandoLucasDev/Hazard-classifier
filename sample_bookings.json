@@ -1,0 +1,56 @@
+[
+    {
+    "id": "b1",
+    "customerName": "Joao Silva",
+    "companyName": "Residencial Silva",
+    "date": "2025-09-20",
+    "description": "Peças de cozinha e lixo doméstico, sem baterias",
+    "products": ["Household waste"] ,
+    "internalNotes": "cliente afirmou sem produtos perigosos"
+    },
+    {
+    "id": "b2",
+    "customerName": "Maria Souza",
+    "companyName": "Oficina Souza",
+    "date": "2025-09-21",
+    "description": "Óleo de motor e filtros usados",
+    "products": ["Motor oil", "Filters"],
+    "internalNotes": "possível contaminação por óleo"
+    },
+    {
+    "id": "b3",
+    "customerName": "Carlos Pereira",
+    "companyName": "Loja Eletronicos",
+    "date": "2025-09-22",
+    "description": "Vários aparelhos eletrônicos e baterias de lítio",
+    "products": ["Electronics", "Batteries"],
+    "internalNotes": "incluir embalagem segura para baterias"
+    },
+    {
+    "id": "b4",
+    "customerName": "Ana Lima",
+    "companyName": "Pinturas Ana",
+    "date": "2025-09-23",
+    "description": "Tintas à base de óleo e thinner",
+    "products": ["Paint", "Thinner"],
+    "internalNotes": "resíduos de pintura"
+    },
+    {
+    "id": "b5",
+    "customerName": "Roberto Gomes",
+    "companyName": "Horta Feliz",
+    "date": "2025-09-24",
+    "description": "Restos de fertilizantes e agrotóxicos",
+    "products": ["Fertilizer", "Pesticide"],
+    "internalNotes": "cliente descartou corretamente"
+    },
+    {
+    "id": "b6",
+    "customerName": "Lucia Santos",
+    "companyName": "Residencial Santos",
+    "date": "2025-09-25",
+    "description": "Moveis velhos e roupas",
+    "products": ["Furniture"],
+    "internalNotes": "sem risco aparente"
+    }
+    ]
